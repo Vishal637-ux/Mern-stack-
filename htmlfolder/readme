@@ -1,0 +1,50 @@
+1. what is internet 
+2. adreess  to send the msg (analogy taken from post office)
+3.ip adrees over  (server is like bank how store our website)
+4. computer ko ip isp deta hai .
+5.  net on ip adress allocate and off delete .
+6.coder army .in call dns system  have this have ip adress of coder army sab ka ip adress hoga 
+7. DNS (give ip adress)->my laptop->coder army 
+(ns lookup.io) ip adress 
+8. DNS recursive server ->root server (.com) ->tld server(.com)->authoritative server(give ip adreess )
+9.permanent adress is mac adress medium acuses contorl 
+(sender ip,smac , reciverchat ,rip, rmac)
+10. port  number [sip smac sport reel rip rmac rport]
+11. https  (secure data )
+12 two type of ip adress (ipv4,ipv6)
+ipv4 =0.0.0.0->255.255.255.255 ip6=>0.0.0.0 4.3 billion only 
+
+ipv6= 2^128
+ 
+ 13 macadress means apne divice kitne tariko se data trnsfer kr sakte ho 
+ 14.port nuber 16 bit unsigend 
+ [ftp]
+15.  prn drive to share the data  router (diifrent diferrent eg. iit bombaya and iit delhi  to coneect both we need router )
+
+  16. two type of adress private and public ip adress 
+
+17.jb msg system ke bahar ajayeaga tab public adress use hota ahai.
+
+ 17.public ip globally unique  and private ip unique in local network 
+ router - switch - wan  withinn the local network hum without 
+  mac adress se bhi data tranfer ker sakte hai 
+  18. data ko transfer karna internet ka kam 
+
+  19.vpn kya hai 
+   <!-- what is web developement -->
+ html static website 
+ css coloring 
+ javascript mind 
+  server backend  (bussiness logic and authentication session token) data base ( whre my actual infoamtion is store )
+   node js expreess sever 
+
+   
+day4
+ absolute path 
+ relative path/ and ../
+
+  relative path sirf folder tk hi rahta ahai 
+  ./
+
+
+
